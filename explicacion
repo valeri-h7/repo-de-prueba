@@ -1,0 +1,9 @@
+segumiiento
+
+git add .
+
+renombrar la rama 
+git branch
+
+añadir origen
+git remote add origin git remote add origin https://github.com/valeri-h7/repo-de-prueba.git
