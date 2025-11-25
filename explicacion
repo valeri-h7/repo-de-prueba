@@ -1,6 +1,12 @@
-segumiiento
+Pasos
 
-git add .
+git init   U
+
+git add .   A
+
+git commit -m "..."  M
+
+
 
 renombrar la rama 
 git branch
