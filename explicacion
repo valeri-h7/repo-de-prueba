@@ -8,8 +8,17 @@ git commit -m "..."  M
 
 
 
-renombrar la rama 
-git branch
+Renombrar la rama principal de master a rain
+git branch -M main
 
-añadir origen
-git remote add origin git remote add origin https://github.com/valeri-h7/repo-de-prueba.git
+Dar seguimiento a un repositorio remoto
+git remote add origin https://github.com/valeri-h7/repo-de-prueba.git
+
+enviar el ultimo commit a la rama principal
+git push -u origin main
+
+Una vez ya creado el repro y quieras subir algun cambio
+
+git add .
+git commit -m "..."
+git push
